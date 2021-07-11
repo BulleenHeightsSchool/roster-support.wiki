@@ -14,3 +14,5 @@ Thanks!
 
 [2. Absences](./2.-Absences)
 
+[Give Feedback](./Give-Feedback)
+
