@@ -8,3 +8,8 @@ We've designed the app to be as intuitive as possible. If you have yet to use th
 
 Thanks!
 
+# Pages
+
+[1. Sign In](./1.-Sign-In)
+[2. Absences](./2.-Absences)
+
