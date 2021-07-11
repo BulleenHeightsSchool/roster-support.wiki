@@ -8,4 +8,4 @@ Additional information that would assist include: the device and browser you wer
 
 We're in the middle of setting up a dedicated feedback system. For the time being you can email me (Kevin) personally at [kzhe0012@student.monash.edu](mailto:kzhe0012@student.monash.edu?subject=Roster%20Application%20Feedback), or Marcel at [Marcel.Peeters@education.vic.gov.au](mailto:Marcel.Peeters@education.vic.gov.au?subject=Roster%20Application%20Feedback).
 
-We appreciate your time and dedication.
+Thanks for your time and support.
