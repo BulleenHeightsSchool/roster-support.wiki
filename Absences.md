@@ -1,4 +1,4 @@
-Requires an account with edit access
+Editing the absences requires an account with edit access. The app is live and all changes are saved automatically.
 
 # Adding an Absence
 
@@ -22,8 +22,6 @@ To assign a brand new staff that is not in the app as a replacement staff, click
 # Specify Replacement Staff for Duties
 
 If a staff has recess or lunch duties, they might need to be replaced. Open the *Assignment @ Location, Time Slot* section to choose a replacement.
-
-The app is live and all changes are saved automatically.
 
 # Applying Absences
 
