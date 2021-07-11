@@ -6,3 +6,5 @@ This wiki contains some guides to help the rostering app trials to run smoothly.
 
 If you have yet to use the app, I recommend that you give it a try blind (without reading any of the guides). Make a note of any hitches or problems you encounter, and forward them to us. That'll really help us nail down what needs changing.
 
+Thanks!
+
