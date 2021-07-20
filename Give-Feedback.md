@@ -4,8 +4,8 @@ If you'd like to speak to us about anything related to the rostering app, such a
 - Positive Feedback
 - Suggestions
 
-Additional information that would assist include: the device and browser you were using, steps to replicate the issue, and/or relevant screenshots.
-
 Please email us at [5099-roster@schools.vic.edu.au](mailto:5099-roster@schools.vic.edu.au?subject=Roster%20Application%20Feedback).
+
+Additional information that would assist include: the device and browser you were using, steps to replicate the issue, and/or relevant screenshots.
 
 Thanks for your time and support.
